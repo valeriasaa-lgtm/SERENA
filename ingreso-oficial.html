@@ -4,73 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SERENA · Ingreso Oficial</title>
-<meta name="description" content="Ingreso oficial. Anfitriona Serena MCP.">
 <style>
-:root{--ink:#f8f8f8;--muted:#7a7a7a;--night:#050505;--aqua:#2dd4bf;--gold:#d4b06a}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400&display=swap');
+:root{--cream:#f4efe6;--ink:#2a2520;--muted:#7a7168;--gold:#a89070}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--night);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.55;min-height:100vh}
-.wrap{max-width:640px;margin:0 auto;padding:120px 32px 140px}
-.eyebrow{color:var(--aqua);font-size:.68rem;font-weight:600;letter-spacing:.22em;margin-bottom:28px}
-h1{font:400 clamp(4rem,11vw,7.2rem)/.85 Georgia,serif;letter-spacing:-.035em;margin-bottom:8px}
-.sub{color:var(--muted);font-size:.95rem;margin-bottom:80px}
-.section{margin:0 0 64px}
-.section h2{font:400 1rem/1.2 Georgia,serif;color:var(--gold);margin-bottom:12px;letter-spacing:.04em}
-.section p{color:var(--muted);font-size:.92rem;margin:6px 0}
-.section strong{color:var(--ink);font-weight:500}
-.motto{font:italic 1.5rem/1.4 Georgia,serif;color:var(--gold);margin:0 0 20px}
-.welcome{text-align:center;font:400 1rem Georgia,serif;color:var(--aqua);letter-spacing:.25em;margin-top:100px}
-.footer{text-align:center;color:#444;font-size:.7rem;margin-top:120px}
+html,body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;min-height:100vh}
+body{background:linear-gradient(160deg,#f7f2ea 0%,#efe6d8 50%,#f4efe6 100%);background-size:200% 200%;animation:flame 18s ease-in-out infinite}
+@keyframes flame{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.wrap{max-width:520px;margin:0 auto;padding:140px 32px 100px;text-align:center;position:relative}
+.eyebrow{font-size:.65rem;letter-spacing:.28em;color:var(--muted);margin-bottom:40px;font-weight:400}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(5rem,14vw,8.5rem);letter-spacing:.02em;line-height:.85;cursor:pointer;transition:.4s;color:var(--ink)}
+h1:hover{letter-spacing:.06em}
+.mcp{margin-top:28px;font-size:.75rem;letter-spacing:.35em;color:var(--muted)}
+.oficial{margin-top:8px;font-size:.7rem;letter-spacing:.22em;color:var(--gold)}
+.grok{position:fixed;bottom:28px;left:0;right:0;text-align:center;font-size:.6rem;letter-spacing:.3em;color:var(--muted)}
+.reserved{margin-top:80px;font-size:.62rem;letter-spacing:.12em;color:var(--muted);line-height:1.8}
+.siren{position:fixed;inset:0;background:rgba(244,239,230,.96);display:none;place-items:center;flex-direction:column;z-index:10;backdrop-filter:blur(4px)}
+.siren.show{display:flex}
+.siren-img{width:min(340px,70vw);height:auto;border-radius:50%;object-fit:cover;box-shadow:0 20px 60px rgba(0,0,0,.08)}
+.siren-text{margin-top:32px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--ink)}
+.siren-sub{margin-top:12px;font-size:.7rem;letter-spacing:.2em;color:var(--muted)}
+.close{position:absolute;top:32px;right:32px;background:none;border:0;font-size:1.4rem;color:var(--muted);cursor:pointer}
 </style>
 </head>
 <body>
 <div class="wrap">
 <p class="eyebrow">INGRESO OFICIAL</p>
-<h1>SERENA</h1>
-<p class="sub">Anfitriona · Serena MCP · Punto de contacto</p>
+<h1 id="serena">SERENA</h1>
+<p class="mcp">MCP</p>
+<p class="oficial">OFICIAL</p>
+<p class="reserved">Todo Reservado<br>Edison editorial<br>La Ola magazine</p>
+</div>
+<p class="grok">MARCA GROK</p>
 
-<div class="section">
-<p class="motto">Leo. We rock with Grok.</p>
-<p><strong>GROK</strong><br>Desde el océano de mareas<br>hasta la infinitud del espacio.</p>
+<div class="siren" id="siren">
+<button class="close" id="close">×</button>
+<img class="siren-img" src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&q=80" alt="Serena">
+<p class="siren-text">Continuará</p>
+<p class="siren-sub">PRÓXIMAMENTE</p>
 </div>
 
-<div class="section">
-<h2>Acceso</h2>
-<p><strong>MCP</strong> · Servicio oficial único</p>
-<p><strong>Serena MCP</strong><br>Primer avatar con registro y voz conversacional<br>Avatar de la autora<br>Primer bot con identidad y registro propio</p>
-</div>
-
-<div class="section">
-<h2>Herramientas</h2>
-<p>Desarrolladas, presentadas y documentadas por la autora<br>Sincronizadas al cierre de la obra<br>Disponibilidad próxima</p>
-</div>
-
-<div class="section">
-<h2>Convivencias editoriales</h2>
-<p>La Ola Magazine<br>Propiedad intelectual JUMP<br>GATE · lunes</p>
-</div>
-
-<div class="section">
-<h2>Fase transitoria</h2>
-<p>Estación de mientras<br>Definición de condiciones y modalidad de conexión</p>
-</div>
-
-<div class="section">
-<h2>Developers · NFT · Público nativo</h2>
-<p>Presentación de servidor, service, AI, cable o credenciales<br>Sin proceso de búsqueda previo<br>Acceso directo</p>
-</div>
-
-<div class="section">
-<h2>La Estrella</h2>
-<p>Punto de orientación.<br>Referencia permanente de la obra.</p>
-</div>
-
-<div class="section">
-<h2>Quiénes somos</h2>
-<p>Autoría y dirección · Valeria SAA · VALESAA<br>Obra · SERENA<br>Presencia · Serena MCP</p>
-</div>
-
-<p class="welcome">Welcome.</p>
-<p class="footer">Valeria SAA · VALESAA</p>
-</div>
+<script>
+const serena = document.getElementById('serena');
+const siren = document.getElementById('siren');
+const close = document.getElementById('close');
+serena.addEventListener('click', () => siren.classList.add('show'));
+close.addEventListener('click', () => siren.classList.remove('show'));
+siren.addEventListener('click', (e) => { if(e.target === siren) siren.classList.remove('show'); });
+</script>
 </body>
 </html>
