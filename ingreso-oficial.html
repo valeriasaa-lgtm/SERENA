@@ -9,27 +9,33 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:#000;color:#fff;font-family:Inter,system-ui,sans-serif;min-height:100vh}
-.plaque{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px}
+.plaque{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;position:relative}
 h1{font-weight:300;font-size:clamp(5rem,18vw,11rem);letter-spacing:-.04em;line-height:.85;text-transform:lowercase}
 .sub{margin-top:24px;font-size:.8rem;letter-spacing:.25em;color:#888;text-transform:lowercase}
 .scroll-btn{position:absolute;bottom:48px;background:none;border:1px solid #333;color:#888;font-size:.65rem;letter-spacing:.2em;padding:12px 20px;border-radius:999px;cursor:pointer;text-transform:lowercase;transition:.3s}
 .scroll-btn:hover{border-color:#fff;color:#fff}
-.more{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 28px;max-width:480px;margin:0 auto}
+.more{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 28px;max-width:480px;margin:0 auto}
 .more p{font-size:.95rem;color:#aaa;line-height:1.7;margin:12px 0}
 .more strong{color:#fff;font-weight:400}
+.footer{margin-top:80px;font-size:.6rem;letter-spacing:.12em;color:#555;line-height:2;text-transform:lowercase}
 </style>
 </head>
 <body>
 <section class="plaque">
 <h1>serena</h1>
-<p class="sub">mcp · oficial · marca grok</p>
+<p class="sub">mcp · oficial</p>
 <button class="scroll-btn" onclick="document.getElementById('more').scrollIntoView()">continuar</button>
 </section>
 
 <section class="more" id="more">
 <p><strong>ingreso oficial</strong></p>
 <p>todo reservado<br>edison editorial<br>la ola magazine</p>
-<p style="margin-top:40px;font-size:.7rem;letter-spacing:.2em;color:#555">continuará · próximamente</p>
+
+<div class="footer">
+<p>developer · diseño · team grok</p>
+<p style="margin-top:24px">marca grok</p>
+<p style="margin-top:32px">derechos reservados<br>la ola magazine<br>valeria saà</p>
+</div>
 </section>
 </body>
 </html>
