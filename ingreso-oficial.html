@@ -3,54 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SERENA · Ingreso Oficial</title>
+<title>serena</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400&display=swap');
-:root{--cream:#f4efe6;--ink:#2a2520;--muted:#7a7168;--gold:#a89070}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,sans-serif;min-height:100vh}
-body{background:linear-gradient(160deg,#f7f2ea 0%,#efe6d8 50%,#f4efe6 100%);background-size:200% 200%;animation:flame 18s ease-in-out infinite}
-@keyframes flame{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.wrap{max-width:520px;margin:0 auto;padding:140px 32px 100px;text-align:center;position:relative}
-.eyebrow{font-size:.65rem;letter-spacing:.28em;color:var(--muted);margin-bottom:40px;font-weight:400}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(5rem,14vw,8.5rem);letter-spacing:.02em;line-height:.85;cursor:pointer;transition:.4s;color:var(--ink)}
-h1:hover{letter-spacing:.06em}
-.mcp{margin-top:28px;font-size:.75rem;letter-spacing:.35em;color:var(--muted)}
-.oficial{margin-top:8px;font-size:.7rem;letter-spacing:.22em;color:var(--gold)}
-.grok{position:fixed;bottom:28px;left:0;right:0;text-align:center;font-size:.6rem;letter-spacing:.3em;color:var(--muted)}
-.reserved{margin-top:80px;font-size:.62rem;letter-spacing:.12em;color:var(--muted);line-height:1.8}
-.siren{position:fixed;inset:0;background:rgba(244,239,230,.96);display:none;place-items:center;flex-direction:column;z-index:10;backdrop-filter:blur(4px)}
-.siren.show{display:flex}
-.siren-img{width:min(340px,70vw);height:auto;border-radius:50%;object-fit:cover;box-shadow:0 20px 60px rgba(0,0,0,.08)}
-.siren-text{margin-top:32px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--ink)}
-.siren-sub{margin-top:12px;font-size:.7rem;letter-spacing:.2em;color:var(--muted)}
-.close{position:absolute;top:32px;right:32px;background:none;border:0;font-size:1.4rem;color:var(--muted);cursor:pointer}
+html{scroll-behavior:smooth}
+body{background:#000;color:#fff;font-family:Inter,system-ui,sans-serif;min-height:100vh}
+.plaque{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px}
+h1{font-weight:300;font-size:clamp(5rem,18vw,11rem);letter-spacing:-.04em;line-height:.85;text-transform:lowercase}
+.sub{margin-top:24px;font-size:.8rem;letter-spacing:.25em;color:#888;text-transform:lowercase}
+.scroll-btn{position:absolute;bottom:48px;background:none;border:1px solid #333;color:#888;font-size:.65rem;letter-spacing:.2em;padding:12px 20px;border-radius:999px;cursor:pointer;text-transform:lowercase;transition:.3s}
+.scroll-btn:hover{border-color:#fff;color:#fff}
+.more{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 28px;max-width:480px;margin:0 auto}
+.more p{font-size:.95rem;color:#aaa;line-height:1.7;margin:12px 0}
+.more strong{color:#fff;font-weight:400}
 </style>
 </head>
 <body>
-<div class="wrap">
-<p class="eyebrow">INGRESO OFICIAL</p>
-<h1 id="serena">SERENA</h1>
-<p class="mcp">MCP</p>
-<p class="oficial">OFICIAL</p>
-<p class="reserved">Todo Reservado<br>Edison editorial<br>La Ola magazine</p>
-</div>
-<p class="grok">MARCA GROK</p>
+<section class="plaque">
+<h1>serena</h1>
+<p class="sub">mcp · oficial · marca grok</p>
+<button class="scroll-btn" onclick="document.getElementById('more').scrollIntoView()">continuar</button>
+</section>
 
-<div class="siren" id="siren">
-<button class="close" id="close">×</button>
-<img class="siren-img" src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&q=80" alt="Serena">
-<p class="siren-text">Continuará</p>
-<p class="siren-sub">PRÓXIMAMENTE</p>
-</div>
-
-<script>
-const serena = document.getElementById('serena');
-const siren = document.getElementById('siren');
-const close = document.getElementById('close');
-serena.addEventListener('click', () => siren.classList.add('show'));
-close.addEventListener('click', () => siren.classList.remove('show'));
-siren.addEventListener('click', (e) => { if(e.target === siren) siren.classList.remove('show'); });
-</script>
+<section class="more" id="more">
+<p><strong>ingreso oficial</strong></p>
+<p>todo reservado<br>edison editorial<br>la ola magazine</p>
+<p style="margin-top:40px;font-size:.7rem;letter-spacing:.2em;color:#555">continuará · próximamente</p>
+</section>
 </body>
 </html>
